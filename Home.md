@@ -4,6 +4,10 @@ What is Unit Testing?
 Interactions
 ------------
 
+While an interaction looks similar to a regular method invocation, it is simply a way to express which method invocations are expected to occur.
+
+`doSome` is interaction.
+
 ```java
 
 class A {
@@ -19,6 +23,9 @@ class A {
 
 Interaction cardinality
 -----------------------
+
+how often a method call is expected, can be 0 or *.
+
 ```java
 class A {
    B b;
