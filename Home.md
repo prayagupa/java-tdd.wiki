@@ -39,6 +39,15 @@ class A {
 }
 ```
 
+Target cardinality
+------------------------
+
+which dependency object is expected to receive the method call
+
+```java
+
+```
+
 Arguments constraints
 -----------------------
 
