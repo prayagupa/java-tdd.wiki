@@ -1,8 +1,10 @@
 What is Unit Testing?
 ------
 
-Interactions
-------------
+Unit Testing key concepts
+---
+
+1) Interactions
 
 While an interaction looks similar to a regular method invocation, it is simply a way to express which method invocations are expected to occur.
 
@@ -21,8 +23,7 @@ class A {
 }
 ```
 
-Interaction cardinality
------------------------
+2) Interaction cardinality
 
 how often a method call is expected, can be 0 or *.
 
@@ -39,8 +40,7 @@ class A {
 }
 ```
 
-Target cardinality
-------------------------
+3) Target cardinality
 
 which dependency object is expected to receive the method call
 
@@ -48,8 +48,7 @@ which dependency object is expected to receive the method call
 
 ```
 
-Arguments constraints
------------------------
+4) Arguments constraints
 
 ```java
 class A {
