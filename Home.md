@@ -1,6 +1,10 @@
 What is Unit Testing?
 ------
 
+![](https://martinfowler.com/bliki/images/unitTest/sketch.png)
+
+- references: https://martinfowler.com/bliki/UnitTest.html
+
 Unit Testing key concepts
 ---
 
@@ -65,6 +69,7 @@ class A {
 ```
 - `b.doSome` is invoked with `args1`
 - `c.doSome` is invoked with `cargs1`
+
 
 Unit Testing Standards
 ----------------------
